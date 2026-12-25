@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./preview.svg" alt="Vista " width="1000">
+  <img src="screenshot.png" alt="Vista " width="1000">
 </p>
 # Tohka Theme
 
