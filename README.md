@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./preview.svg" alt="Vista " width="1000">
+</p>
 # Tohka Theme
 
 > **Proyecto académico y personal de aprendizaje.**
